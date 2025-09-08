@@ -1,0 +1,122 @@
+{% extends 'principal/base.html' %}
+{% load static %}
+
+{% block content %}
+  <h2 class="mb-4 text-center">Galería de Valorant</h2>
+  <p class="text-center">
+    Explora algunos de los mejores <strong>momentos, agentes, mapas y jugadas</strong> del mundo de Valorant.  
+    Todas las imágenes están alineadas y listas para que puedas añadir más contenido fácilmente.
+  </p>
+
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 mt-4">
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://img.redbull.com/images/q_auto,f_auto/redbullcom/2020/6/9/gmgduz6w4vjmieigftht/valorant-ascent-mapa-guia" class="thumb" alt="Mapa Ascent">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Mapa: Ascent</h5>
+          <p class="card-text">Uno de los escenarios más icónicos y estratégicos del juego.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://i.pinimg.com/564x/31/df/2c/31df2c766974a098797bc41a1a69343c.jpg" class="thumb" alt="Agente Jett">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Agente: Jett</h5>
+          <p class="card-text">Una duelista explosiva con movilidad única.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://cdn.sanity.io/images/dsfx7636/news_live/312d8bc7ba84f6b051790ad04600b7bc4b71b0d5-1920x1080.jpg" class="thumb" alt="Esports">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Competencias</h5>
+          <p class="card-text">Los esports de Valorant crecen con torneos cada vez más grandes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRosVD1725Fabh3WTdnPhUEMm_NGWTpbdFHkA&s" class="thumb" alt="Mapa Bind">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Mapa: Bind</h5>
+          <p class="card-text">Con teleporters únicos que permiten estrategias creativas.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/94d795777116652279c4de73ba19976639c12f5d-1920x1080.jpg" class="thumb" alt="Gameplay explosivo">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Jugadas destacadas</h5>
+          <p class="card-text">Momentos memorables llenos de adrenalina y habilidad.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card gallery-card h-100">
+        <div class="thumb-wrap">
+          <img src="https://static.wikia.nocookie.net/valorant/images/3/3a/Closed_Beta_Promo.jpg/revision/latest?cb=20200409115659" class="thumb" alt="Agentes equipo">
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title">Equipo completo</h5>
+          <p class="card-text">La diversidad de agentes hace cada partida única.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <style>
+    .gallery-card {
+      border: 0;
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+    }
+
+    
+    .thumb-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3; 
+      overflow: hidden;
+    }
+
+    .thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .4s ease;
+    }
+
+    .gallery-card:hover .thumb {
+      transform: scale(1.08);
+    }
+  </style>
+{% endblock %}
+
+
+
+

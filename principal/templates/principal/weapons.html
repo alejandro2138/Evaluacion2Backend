@@ -1,0 +1,63 @@
+{% extends 'principal/base.html' %}
+
+{% block content %}
+<div class="container mt-4">
+
+  <h1 class="text-center mb-4">Armas de Valorant</h1>
+  <p class="text-center lead">Aquí tienes una lista de las armas más usadas y sus características principales.</p>
+
+  <div class="row">
+
+    <div class="col-md-3 mb-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://liquipedia.net/commons/images/thumb/9/98/Vandal_ar-762_VALORANT.png/600px-Vandal_ar-762_VALORANT.png" class="card-img-top" alt="Vandal">
+        <div class="card-body">
+          <h5 class="card-title">Vandal</h5>
+          <p class="card-text">Rifle de asalto con gran daño por bala. Ideal a larga distancia.</p>
+          <span class="badge bg-primary">Costo: 2900</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://images2.minutemediacdn.com/image/upload/c_crop,w_1622,h_912,x_134,y_144/c_fill,w_1440,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/dbltap_en_international_web/01gaway5jtm3st41h23q.jpg" class="card-img-top" alt="Phantom">
+        <div class="card-body">
+          <h5 class="card-title">Phantom</h5>
+          <p class="card-text">Rifle de asalto con silenciador. Mejor en corta y media distancia.</p>
+          <span class="badge bg-success">Costo: 2900</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://cdn-wp.thesportsrush.com/2022/12/09c6b020-screenshot-2022-12-22-113445.jpg" class="card-img-top" alt="Operator">
+        <div class="card-body">
+          <h5 class="card-title">Operator</h5>
+          <p class="card-text">Rifle de francotirador. Un disparo a la cabeza o al cuerpo = muerte segura.</p>
+          <span class="badge bg-danger">Costo: 4700</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://static.wikia.nocookie.net/valorant/images/9/90/Spectre.png/revision/latest?cb=20230711205305" class="card-img-top" alt="Spectre">
+        <div class="card-body">
+          <h5 class="card-title">Spectre</h5>
+          <p class="card-text">Subfusil con gran cadencia de fuego. Letal en rondas de bajo presupuesto.</p>
+          <span class="badge bg-warning text-dark">Costo: 1600</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="alert alert-info text-center mt-4">
+    💡 Consejo: <strong>Vandal</strong> es mejor para tiros a la cabeza a distancia, mientras que <strong>Phantom</strong> destaca en enfrentamientos cercanos.
+  </div>
+
+</div>
+{% endblock %}
+

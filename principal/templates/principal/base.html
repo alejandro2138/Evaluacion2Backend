@@ -1,0 +1,126 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Martes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts fuera de <style> -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+    }
+    h1, h2, h3, .navbar-brand {
+      font-family: 'Oswald', Arial, sans-serif;
+    }
+    .header-custom {
+      background-image: url("https://cdn1.epicgames.com/offer/cbd5b3d310a54b12bf3fe8c41994174f/EGS_VALORANT_RiotGames_S1_2560x1440-7d279548324d3a3cbef40e1dc7e84994");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="text-white text-center p-4 header-custom">
+    <h1>Bienvenido a Valorant</h1>
+  </header>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="{% url 'home' %}">Valorant</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="{% url 'home' %}">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'gallery' %}">Galería Valorant</a>
+          </li>
+        
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'faq' %}">Preguntas Frecuentes</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Cosas de Valorant
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="{% url 'agents' %}">Agentes</a></li>
+              <li><a class="dropdown-item" href="{% url 'weapons' %}">Armas</a></li>
+              <li><hr class="dropdown-divider"></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <div class="row">
+      <main class="col-md-8">
+        {% block content %}{% endblock %}
+      </main>
+
+      <aside class="col-md-4 d-flex justify-content-center align-items-center">
+        <div class="bg-light text-dark p-3 shadow-lg" 
+             style="border-radius: 15px; width: 100%; max-width: 320px; min-height: 300px; text-align: center;">
+          
+          <h4 class="fw-bold mb-3">Publicidad</h4>
+          
+          <img src="https://www.pulsar.gg/cdn/shop/files/Tenz-RED-Software.png?v=1750229686" 
+               class="img-fluid rounded mb-3" alt="Publicidad">
+          
+          <p>
+            ¿Quieres jugar como un pro? 🎯  
+            Descubre el <strong>Finalmouse Starlight</strong>, el mouse que usa 
+            <a href="https://liquipedia.net/valorant/TenZ" target="_blank" class="fw-bold">TenZ</a>.  
+          </p>
+          
+          <a href="https://www.pulsar.gg/pages/tenz" target="_blank" class="btn btn-dark btn-sm mt-2">
+            ¡Consíguelo aquí!
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>
+      <a href="https://valorant.cl" target="_blank" class="text-white">Valorant.cl</a>
+    </p>
+
+    <div>
+      Redes Sociales: 
+      <img src="https://brandemia.org/contenido/subidas/2017/10/logo_youtube-1-960x640.jpg" 
+           alt="Youtube" style="width: 20px; height: 20px;">
+      <a href="https://www.youtube.com/@valorantlatam" target="_blank" class="text-white">YouTube</a> | 
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" 
+           alt="Instagram" style="width: 20px; height: 20px;">
+      <a href="https://www.instagram.com/valorantlatam/" target="_blank" class="text-white">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

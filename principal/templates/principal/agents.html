@@ -1,0 +1,78 @@
+{% extends 'principal/base.html' %}
+
+{% block content %}
+<style>
+  body {
+    background: url('https://images8.alphacoders.com/110/1108121.jpg') no-repeat center center fixed;
+    background-size: cover;
+  }
+
+  .card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 0, 85, 0.8);
+  }
+
+  .card img {
+    height: 350px;
+    object-fit: cover;
+  }
+
+  .card-body {
+    background: rgba(0,0,0,0.8);
+    color: white;
+  }
+
+  .card-title {
+    color: #ff4655;
+    font-weight: bold;
+  }
+</style>
+
+<div class="container my-4">
+  <h2 class="text-center fw-bold mb-4 text-white"> Agentes de Valorant </h2>
+  
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="https://static.wikia.nocookie.net/valorant-lore/images/2/24/Jett_-_Full_body.png/revision/latest?cb=20241030123829" 
+             class="card-img-top" alt="Jett">
+        <div class="card-body text-center">
+          <h5 class="card-title">Jett</h5>
+          <p class="card-text">Una duelista extremadamente ágil, ideal para flanquear y sorprender enemigos.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="https://fbi.cults3d.com/uploaders/20119307/illustration-file/6243225d-6230-4b84-81ce-f01b67fdfa9a/02_04_2023-15_15_19.png" 
+             class="card-img-top" alt="Phoenix">
+        <div class="card-body text-center">
+          <h5 class="card-title">Phoenix</h5>
+          <p class="card-text">Con su fuego controla el ritmo de la partida: se cura, ataca y domina el campo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="https://www.exitlag.com/blog/wp-content/uploads/2024/07/sage-valorant.webp" 
+             class="card-img-top" alt="Sage">
+        <div class="card-body text-center">
+          <h5 class="card-title">Sage</h5>
+          <p class="card-text">Sanadora y guardiana del equipo, capaz de revivir aliados y frenar el avance enemigo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+

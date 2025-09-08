@@ -1,0 +1,22 @@
+{% extends "principal/base.html" %}
+
+{% block content %}
+<h1>Buscar</h1>
+
+<form method="get">
+    <input type="text" name="q" placeholder="Escribe algo..." value="{{ query|default:'' }}">
+    <button type="submit">Buscar</button>
+</form>
+
+{% if query %}
+    <h2>Resultados para "{{ query }}":</h2>
+    <ul>
+        {% for r in resultados %}
+            <li>{{ r }}</li>
+        {% empty %}
+            <li>No se encontraron resultados.</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+{% endblock %}
+
