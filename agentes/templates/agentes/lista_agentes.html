@@ -1,0 +1,31 @@
+{% extends 'principal/base.html' %}
+{% block content %}
+<h2>Lista de Agentes</h2>
+<div class="row">
+  {% for agente in agentes %}
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="{{ agente.imagen.url }}" class="card-img-top" alt="{{ agente.nombre }}">
+        <div class="card-body">
+          <h5 class="card-title">{{ agente.nombre }}</h5>
+          <p class="card-text">{{ agente.descripcion }}</p>
+          <span class="badge bg-primary">{{ agente.rol }}</span>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+<div class="mt-4">
+  <nav>
+    <ul class="pagination">
+      {% if agentes.has_previous %}
+        <li class="page-item"><a class="page-link" href="?page={{ agentes.previous_page_number }}">Anterior</a></li>
+      {% endif %}
+      <li class="page-item active"><span class="page-link">{{ agentes.number }}</span></li>
+      {% if agentes.has_next %}
+        <li class="page-item"><a class="page-link" href="?page={{ agentes.next_page_number }}">Siguiente</a></li>
+      {% endif %}
+    </ul>
+  </nav>
+</div>
+{% endblock %}
